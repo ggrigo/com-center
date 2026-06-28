@@ -1,0 +1,14 @@
+{
+  "name": "com-center",
+  "owner": {
+    "name": "Georgios Grigoriadis",
+    "email": "ggrigo@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "com-center",
+      "source": "./",
+      "description": "Run a command-center session: you queue tasks, Claude fans each one out as a background session so the main loop never blocks, keeps a running board, and relays each result as it lands."
+    }
+  ]
+}

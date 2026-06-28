@@ -1,0 +1,23 @@
+{
+  "name": "com-center",
+  "version": "1.3.0",
+  "description": "Run a command-center session: you queue tasks, Claude fans each one out as a background session so the main loop never blocks, keeps a running board (launched / running / done), and relays each result as it lands. The orchestration working method for staying responsive while parallel work-streams run.",
+  "author": {
+    "name": "Georgios Grigoriadis",
+    "email": "ggrigo@gmail.com"
+  },
+  "homepage": "https://github.com/ggrigo/com-center",
+  "repository": "https://github.com/ggrigo/com-center",
+  "license": "MIT",
+  "keywords": [
+    "orchestration",
+    "command-center",
+    "background-agents",
+    "fan-out",
+    "parallel",
+    "claude-code",
+    "cowork",
+    "agents",
+    "dispatch"
+  ]
+}
